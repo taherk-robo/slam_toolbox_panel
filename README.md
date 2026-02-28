@@ -126,8 +126,8 @@ Both commands should print matching package names. If nothing appears, the insta
 ### Step 1 — Clone the repository
 
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/<REPO_NAME>.git
-cd <REPO_NAME>
+git clone https://github.com/taherk-robo/slam_toolbox_panel
+cd slam_toolbox_panel
 ```
 
 ### Step 2 — Install dependencies
@@ -550,8 +550,4 @@ This panel allows students and researchers to:
 - Serialize and deserialize full SLAM state for session continuity
 - Replace the RViz-based slam_toolbox plugin workflow with a Foxglove-native experience
 
----
 
-## License
-
-MIT License — see `LICENSE` file for details.
